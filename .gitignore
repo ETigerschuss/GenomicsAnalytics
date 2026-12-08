@@ -1,0 +1,12 @@
+# Course genome — distributed separately, never commit (see data/README.md)
+anonymous_genome_v5_build37.txt
+*genome*.txt
+*.23andme.txt
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.~lock.*
